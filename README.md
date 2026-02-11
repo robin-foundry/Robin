@@ -1,4 +1,6 @@
-<img width="1151" height="452" alt="Header" src="https://github.com/user-attachments/assets/e1335fd9-204b-4814-9045-e3e57d4f3db3" />
+<div align="center">
+  <img width="400" alt="Header" src="https://github.com/user-attachments/assets/e1335fd9-204b-4814-9045-e3e57d4f3db3" />
+</div>
 
 
 ## 📌 项目简介
