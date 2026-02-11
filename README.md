@@ -14,7 +14,7 @@
 
 * 单文件便携，下载后直接运行，不需要安装
 * 界面现代美观，还有简单好看的动画效果
-* 在官方客户端的设计基础上进行改进
+* 根据官方客户端所具有的功能进行改进
 
 ## 🧱 技术栈
 
@@ -30,14 +30,14 @@
 ### 环境要求
 
 * Windows 10 / 11
-* .NET 10 Desktop Runtime
+* [.NET 10 Desktop Runtime（点击下载）](https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/10.0.3/windowsdesktop-runtime-10.0.3-win-x64.exe)
 
 ### 安装
 
 本项目提供 **单文件（Single-file）便携版**：
 
 * 无需安装，下载后直接运行
-* 不写入系统目录（除非用户自行配置）
+* 不写入系统目录（缓存除外）
 
 ```text
 Robin.exe
